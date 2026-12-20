@@ -1,0 +1,50 @@
+PASS  A024916(27) = 604
+PASS  604 reached at no other n <= 2000
+PASS  A229816(24) = 1322  (counted directly)
+PASS  1322 - 604 = 718
+PASS  604 - 718 = -114 (the recoil)
+      n=24: sum = 491; terms equal to n at k = [1, 2, 3, 4, 6, 8, 12, 24]
+      n=27: sum = 604; terms equal to n at k = [1, 3, 9, 27]
+PASS  n=24: terms equal 24 at all 8 divisors of 24
+PASS  n=27: terms equal 27 at only 4 values (1, 3, 9, 27)
+PASS  lcm(24,27) = 216
+PASS  216 / gcd(114,216) = 36 recoils
+PASS  36 x 114 = 4104 = 19 x 216
+PASS  114/216 = 19/36
+PASS  19/36 = 1/2 + 1/36
+PASS  the state shifted by 114 mod 216 returns after 36 steps
+PASS  19/36 first appears in Farey order 36
+PASS  neighbours of 19/36 in order 36 are 10/19 and 9/17
+PASS  10/19 and 9/17 are Farey neighbours of 19/36 (determinant 1 each side)
+PASS  mediant of 10/19 and 9/17 is 19/36
+PASS  |F_36| = 397 and |F_39| = 475
+PASS  Farey order 12 has 47 terms
+      gear 24: 15 deg per step; turns in 216 ticks = 9; 114 ticks = 270 deg
+      gear 27: 40/3 deg per step; turns in 216 ticks = 8; 114 ticks = 80 deg
+      gear 36: 10 deg per step; turns in 216 ticks = 6; 114 ticks = 60 deg
+PASS  gear of 24 turns 9 times, of 27 8 times, of 36 6 times in 216 ticks
+PASS  114 ticks of the gear of 24 = 270 deg beyond whole turns
+PASS  A2: tick = 5/6 deg and a circle is 432 ticks
+PASS  A2: 114 ticks = 95 deg
+PASS  A2: 4104 ticks = 9.5 circles
+PASS  A2: orbit of the shift mod 180 has 36 points, 5 deg apart
+PASS  A2: 36 deg is not on that orbit
+      (1 deg per tick instead: 30 points, spacing 6; 36 in orbit: True; 4104 ticks = 57/5 circles)
+PASS  axis 36 -> 216 is 180 deg long; five steps of 36
+PASS  261 values from 37 to 297: 297 - 37 + 1 = 261 and 36 + 261 = 297
+PASS  990 = 27.5 x 36 = 27 x 36 + 18
+PASS  36 = (990 - 18) / 27
+PASS  990 = 9 x 10 x 11 = 2.75 x 360
+PASS  36 deg = pi/5; 11 x pi/5 = 6.9115 vs 3 ln 10 = 6.9078
+PASS  each 36 deg step multiplies r by 10^3.001628 = 1003.76
+PASS  step 8 (288 deg) has exponent 24; step 9 (324) 27; step 12 (432) 36
+PASS  1+2+...+11 = 66 = 3 x 19 + 9
+PASS  leaders 1, 2, 5 add to 8 = 2^3; with 3 they add to 11
+PASS  only four different positive numbers adding to 11 are 1, 2, 3, 5
+PASS  36 = 6^2, 216 = 6^3 = 8 x 27, 24 = 3 x 8
+PASS  ALM = 40 + 4 + 0 = 44; YS = 14 + 7 = 21; 29 + 36 = 65 = 44 + 21; 130 / 5 = 26
+PASS  24 pi^2 = 12 x vol(S3), 8 pi^2 = 4 x vol(S3), 4 pi^2 = 2 x vol(S3), with vol(S3) = 2 pi^2
+PASS  12 = 24/2
+PASS  degree of the identity map = (1/24pi^2) int Tr(g^-1 dg)^3 = 1 (numerical)  got 1.0007
+
+All checks passed.
